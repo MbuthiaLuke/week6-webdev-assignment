@@ -1,0 +1,19 @@
+body.dark-theme{
+    background: #222;
+    color: white;
+
+}
+
+#dropZone{
+    width: 200px;
+    height: 200px;
+    line-height: 200px;
+    text-align: center;
+    border: 2px dashed #ccc;
+    margin: 20px;
+
+}
+img{
+    width: 100px;
+    height: 100px;
+}

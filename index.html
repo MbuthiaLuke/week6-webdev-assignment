@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF_8">
+            <meta name="viewpoint" content="widh=device-width, initial-scale=1.0">
+            <title>JavaScript Events</title>
+            <link rel="stylesheet" href="styles/style.css">
+  
+        </head>
+        <body>
+            <!-- === JavaScript Events=== -->
+            <!-- toggle button - dark mode -->
+            <button onclick="toggleTheme()">Toggle Dark Mode</button>
+            <!-- 1. Inline event handlers -->
+            <br><br>
+            <button onclick="alert('Button Clicked')">Click Me 1</button>
+            <p 
+            onmouseover="this.style.color='red'" 
+            onmouseout="this.style.color='black'">
+            Hover over these text...
+            </p>
+
+            <!-- 2. DOM Property method -->
+            <button id="myButton">Click Me 2</button>
+            
+            <!-- 3. Event Listener method -->
+            <p id="output">Waiting...</p>
+            <button id="thirdButton">Click Me 3</button>
+            <br><br>
+            <input type="text" id="inputBox" placeholder="Type something...">
+
+            <!-- Drag & Drop -->
+            <div id="dropZone">Drop Here</div>
+            <img 
+            src="https://images.pexels.com/photos/34104581/pexels-photo-34104581/free-photo-of-gourmet-middle-eastern-dips-on-elegant-platter.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" 
+            alt="Dragabble Image"
+                id="dragItem" 
+                draggable="true" >
+
+            <!-- Form validation -->
+            <form onsubmit="return validateSignUp()">
+                <input type="text" id="username" placeholder="Enter your username"><br />
+                <input type="email" id="email" placeholder="Enter your Email"><br />
+                <input type="password" id="password" placeholder="Enter your password"><br />
+                <button type="button" onclick="validateSignUp()">Submit</button>
+            </form>
+
+        <script src="/scripts/script.js"></script>  
+        
+        </body>
+    </html>
